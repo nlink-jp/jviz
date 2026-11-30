@@ -14,9 +14,9 @@ import (
 var version = "dev"
 
 func main() {
-	port    := flag.Int("port", 8765, "port for local server")
-	watch   := flag.String("watch", "", "JSON file to watch for changes")
-	noOpen  := flag.Bool("no-open", false, "do not auto-open browser")
+	port := flag.Int("port", 8765, "port for local server")
+	watch := flag.String("watch", "", "JSON file to watch for changes")
+	noOpen := flag.Bool("no-open", false, "do not auto-open browser")
 	versionFlag := flag.Bool("version", false, "print version and exit")
 	flag.Parse()
 
@@ -49,7 +49,7 @@ func main() {
 	}
 
 	addr := fmt.Sprintf(":%d", *port)
-	url  := fmt.Sprintf("http://localhost:%d", *port)
+	url := fmt.Sprintf("http://localhost:%d", *port)
 
 	if !*noOpen {
 		go func() {
